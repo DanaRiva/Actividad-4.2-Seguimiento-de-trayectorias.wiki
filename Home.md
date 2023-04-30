@@ -148,8 +148,14 @@ plot(t,Error,'r','LineWidth',2),grid('on'),xlabel('Tiempo [s]'),ylabel('[metros]
 ![d_graficas](https://user-images.githubusercontent.com/100874942/235331870-ae5f982e-ad3e-4350-a254-51f3e1a8dcb3.jpg)
 
 ### e) x =17cos(t)+7cos(17+7t), y = 17sen(t) −7sen(17+7t), t ∈ [0,2π]
+![e_trayectoria](https://user-images.githubusercontent.com/100874942/235332696-3f0851f6-caa2-4231-950d-7de0d67845f0.jpg)
+
+![e_graficas](https://user-images.githubusercontent.com/100874942/235332694-54a9973e-3f7f-4b80-b063-589eee9a8f8d.jpg)
 
 ### f) x =2cos(t), y = 2sen(t)
+![f_trayectoria](https://user-images.githubusercontent.com/100874942/235332875-1c716e24-016a-4424-aadf-c6ec70275c1e.jpg)
+![f_graficas](https://user-images.githubusercontent.com/100874942/235332882-1f500acd-996b-481f-8903-2e26174c68df.jpg)
+
 
 ### g) x =5t−4sen(t), y = 5t−4cos(t)
 
